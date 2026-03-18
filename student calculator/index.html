@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Grade Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <section id="welcomePage" class="page">
+        <div class="box">
+            <h1>WELCOME</h1>
+            <p>Student Grade Calculator</p>
+            <button onclick="showLogin()">Enter</button>
+        </div>
+    </section>
+
+    <section id="loginPage" class="page hidden">
+        <div class="box">
+            <h2>Login</h2>
+            <input id="username" type="text" placeholder="Username">
+            <input id="password" type="password" placeholder="Password">
+            <button onclick="login()">Login</button>
+            <p id="loginError" class="error"></p>
+        </div>
+    </section>
+
+    <section id="detailsPage" class="page hidden">
+        <div class="box">
+            <h2>Student Details</h2>
+            <input id="studentName" type="text" placeholder="Student Name">
+            <input id="studentClass" type="text" placeholder="Class">
+            <input id="rollno" type="number" placeholder="rollno">
+            <button onclick="showMarks()">Next</button>
+        </div>
+    </section>
+
+    <section id="marksPage" class="page hidden">
+        <div class="box">
+            <h2>Enter Marks</h2>
+            <input id="m1" type="number" placeholder="Subject 1">
+            <input id="m2" type="number" placeholder="Subject 2">
+            <input id="m3" type="number" placeholder="Subject 3">
+            <input id="m4" type="number" placeholder="Subject 4">
+            <input id="m5" type="number" placeholder="Subject 5">
+            <button onclick="calculate()">Show Result</button>
+        </div>
+    </section>
+
+    <section id="resultPage" class="page hidden">
+        <div class="box">
+            <h2>Result</h2>
+            <p id="resultName"></p>
+            <p id="rollno"></p>
+            <p id="resultClass"></p>
+            <p id="resultTotal"></p>
+            <p id="resultPercent"></p>
+            <p id="resultGrade"></p>
+
+            
+            <p id="resultRemarks"></p>
+        </div>
+    </section>
+
+<script src="script.js"></script>
+</body>
+</html>
